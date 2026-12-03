@@ -26,12 +26,12 @@ Feel free to explore my profile and some of my work.
 
 <div align="center">
 
-<img src="assets/contributions.svg?v=b0ed64f1" alt="GitHub contribution heatmap, last 12 months" width="100%" />
+<img src="assets/contributions.svg?v=ee88b1ae" alt="GitHub contribution heatmap, last 12 months" width="100%" />
 
 <br />
 <br />
 
-<img src="assets/activity.svg?v=e32d92cb" alt="Activity overview: commits, pull requests, issues and code review" width="100%" />
+<img src="assets/activity.svg?v=5f1809fa" alt="Activity overview: commits, pull requests, issues and code review" width="100%" />
 
 </div>
 
