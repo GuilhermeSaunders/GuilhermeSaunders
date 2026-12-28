@@ -26,7 +26,7 @@ Feel free to explore my profile and some of my work.
 
 <div align="center">
 
-<img src="assets/contributions.svg?v=c7b0fbf8" alt="GitHub contribution heatmap, last 12 months" width="100%" />
+<img src="assets/contributions.svg?v=4b827e8a" alt="GitHub contribution heatmap, last 12 months" width="100%" />
 
 <br />
 <br />
